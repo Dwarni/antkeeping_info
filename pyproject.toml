@@ -45,6 +45,7 @@ dev = [
 # patched versions instead; gitlint only shells out to git and doesn't rely on
 # the specific behavior fixed/changed in these releases.
 override-dependencies = ["click>=8.3.3", "sh>=2.2.4"]
+managed-python = false
 
 [tool.ruff]
 line-length = 88
