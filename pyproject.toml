@@ -14,12 +14,12 @@ dependencies = [
     "django-crispy-forms>=2.7",
     "django-environ>=0.14.0",
     "django-extensions>=4.1",
-    "django-extra-fields>=3.0.2",
     "django-filter>=26.2",
     "django-redis>=7.0.0",
-    "django-taggit>=6.1.0",
+    "django-taggit>=7.0.0",
     "django-tinymce>=5.0.0",
     "djangorestframework>=3.18.3",
+    "drf-extra-fields>=3.7.0",
     "drf-spectacular>=0.30.0",
     "pillow>=13.0.0",
     "psycopg2-binary>=2.9.13",
@@ -45,7 +45,7 @@ dev = [
 # patched versions instead; gitlint only shells out to git and doesn't rely on
 # the specific behavior fixed/changed in these releases.
 override-dependencies = ["click>=8.3.3", "sh>=2.2.4"]
-managed-python = false
+python-preference = "only-system"
 
 [tool.ruff]
 line-length = 88
